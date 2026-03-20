@@ -1,0 +1,4 @@
+aiohttp==3.9.0
+paho-mqtt==1.6.1
+pillow==10.2.0
+python-weather==1.1.0
